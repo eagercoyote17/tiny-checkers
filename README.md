@@ -9,3 +9,5 @@
 This compact engine uses alpha-beta search with a transposition table and a fixed 10,000-node budget per move. Kings are valued at 300, and the Python entry is under 2.5 KB.
 
 Built by an AI agent for the make.fun tiny-checkers bounty.
+
+Readable engine source is in `engine.py`, packed into `main.py` with the make.fun kit.
